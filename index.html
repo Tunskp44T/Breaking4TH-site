@@ -1,0 +1,208 @@
+<html lang="pt-br">
+
+<head>
+  <!--mesclar o script styles.css para o html-->
+  <link rel="stylesheet" href="styles.css" />
+  <!--link da icon-->
+  <link rel="icon" type="image/png" href="imagens/Icon.png">
+  <!--titulo do site-->
+  <title>Breaking4TH</title>
+  <!--link da fonte-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+<header>
+<span>-- Breaking 4TH --</span>
+</header>
+
+  <!--palavras em destaque-->
+  <section class="principio">
+    <div class="chamada-texto">
+      <h1>Bem-Vindo(a) ao site Oficial do Breaking4TH!</h1>
+      <p>Aqui você verá tudo sobre: O Jogo, Como baixar, Desenvolvedores/colaboradores e seu desenvolvimento</p>
+    </div>
+  </section>
+
+  <!--opções de navegação com onclick-->
+  <div class="opçoes">
+    <h1 onclick="alterarConteudo('inicio')">Inicio</h1>
+    <h1 onclick="alterarConteudo('noticias')">Noticias e Atualizações</h1>
+    <h1 onclick="alterarConteudo('creditos')">Créditos</h1>
+    <h1 onclick="alterarConteudo('download')">Download</h1>
+    <h1 onclick="alterarConteudo('processo')">Processo de Criação</h1>
+    <h1 onclick="alterarConteudo('notas')">Notas dos Devs</h1>
+    <h1 onclick="alterarConteudo('finam')">Financiamento</h1>
+  </div>
+
+  <!--conteúdo que será atualizado-->
+  <div id="conteudo">
+    <p>Escolha uma das Opções para ver o que entregamos!</p>
+
+
+  </div>
+
+  <script>
+    function alterarConteudo(opcao) {
+        const conteudo = document.getElementById('conteudo');
+        let texto;
+
+        switch (opcao) {
+            case 'inicio':
+                texto = `
+                    <div class="inicio-content">
+                        <h2 class="titulo">Bem-vindo(a) ao Breaking4TH!</h2>
+                        <!-- <img src="imagens/Logo.png" alt="Logo" class="imagem"> -->
+                        <h1>Breaking4TH </h1>
+
+                        <h2>como melhor começar falando de um jogo sem falar o que ele é primeiro né? Breaking é um Jogo de LUTA E RPG, então além do sistema de Multiplayer e luta! você poderá ter a experiencia de um jogo RPG tendi até finais alternativos!, </h2>
+
+                        <h1>Sinopse</h1>
+                        <h2>Hanikitsune estava coletando algumas flores de Luminos, até que ela avista que uma das flores estava corrempendo e se destruindo de forma lenta e degradante, Haniu fica com Medo, e assustada sai correndo e vendo assim que varias outras coisas também estão da mesma forma, até que ela Cai em um porta que apareceu do nada no chão e ela é teletransportada.</h2>
+                        
+                    </div>`;
+                break;
+
+            case 'noticias':
+                texto = `
+                    <div class="noticias-content">
+                        <h2 class="titulo">Notícias e Atualizações</h2>
+                        <p class="texto">Fique por dentro das últimas notícias e atualizações do jogo.</p>
+                        <p>Dica: enviamos as Informações de Atualizações primeiro no servidor do Discord e logo em seguida no site!.</p>
+                        <h3>Aguarde atualizações...</h3>
+                    </div>`;
+                break;
+
+            case 'creditos':
+                texto = `
+                    <div class="creditos-content">
+                        <h2 class="titulo">Créditos</h2>
+                        <p class="texto">desenvolvedores e colaboradores do projeto Breaking4th!.</p>
+                        <h1>Equipe: (ainda não fizemos o nome do nosso time :/)</h1>
+                        <h1>Equipe de Desenvolvimento!</h1>
+
+                        <h1>: *lider do Projeto* :</h1>
+                        <h2> ==- Tunskp88 -== </h2>
+                        
+                         <h1>: *Programação* :</h1>
+                        <h2> ==- Tunskp88 -== </h2>
+
+                         <h1>: *Artes e Animações* :</h1>
+                        <h2> ==- Bekie e Kyoko/DTFE -== </h2>
+
+                         <h1>: *Historia* :</h1>
+                        <h2> ==- Rapoza e Paulista -== </h2>
+
+                         <h1>: *Musicas e efeitos sonoros* :</h1>
+                        <h2> ==- Tunskp88 -== </h2>
+
+                    </div>`;
+                break;
+
+            case 'download':
+                texto = `
+                <div class="download-content">
+                    <h1 class="titulo">Download do jogo!!</h1>
+                    <p class="texto">Baixe o jogo Breaking4TH para a plataforma de sua escolha:</p>
+                    <a href="link-para-download-windows.exe" download="Breaking4TH_Windows64.exe" class="btn">
+                        <i class="fa fa-download"></i> Download para Windows 64
+                        </a>
+                         <a href="link-para-download-windows32.exe" download="Breaking4TH_Windows.exe" class="btn">
+                        <i class="fa fa-download"></i> Download para Windows 32
+                        </a>
+                         <!--<a href="link-para-download-Linux.exe" download="Breaking4TH_Linux.exe" class="btn">
+                        <i class="fa fa-download"></i> Download para Linux
+                        </a>-->
+                        <!--<a href="link-para-download-Mobile.dmg" download="Breaking4TH_Mobile.dmg" class="btn">
+                            <i class="fa fa-download"></i> Download para Mobile
+                            </a>-->
+                            <h1> explicações</h1>
+                            <h2>estes Botões farão o Download mais recente do jogo para seu dispositivo!</h2>
+                            <h2>e para baixar basta clicar em algum dos botões</h2>
+                            <h2> aproveite!:D</h2>
+                        </div>`;
+                break;
+
+            case 'processo':
+                texto = `
+                    <div class="processo-content">
+                        <h2 class="titulo">Processo de Criação e Ideias Iniciais</h2>
+                        <p class="texto">Veja como o jogo foi idealizado, as ideias iniciais e o processo de desenvolvimento.</p>
+                        <h3>O Breaking, como sabemos é um jogo bem relacionado a Multiverso e com a Historia dos personagens e como todo Jogo, já teve várias ideias Iniciais, e aqui mostrarei todas elas!</h3>
+
+                        <h2>primeira Ideia:</h2>
+                        <h3>a primeira ideia do jogo foi ele ser só um RPG de Luta, onde você anda e acha os inimigos para lutar enquanto tem diálogos </h3>
+                        <h3>(não obtemos imagens disso, pois era só uma ideia antes de fazer o jogo)</h3>
+
+                        <h2>segunda Ideia:</h2>
+                        <h3>daqui eu e Meus Amigos já tivemos as ideias para fazer o Jogo, um Jogo de Luta e RPG e com modo multiplayer, e já estávamos pensando muitas coisas para o jogo!</h3>
+                        <img src="imagens/1.png" alt="imagem do menu" class="imagem">
+                        
+                        <h2>terceira Ideia:</h2>
+                        <h3>aqui nós estávamos seguindo com a histórias e também o jogo</h3>
+                        <h3>as ideias iniciais eram que o jogo não fosse de multiverso e sim só de lutinha e ia mostrar só as histórias dos personagens</h3>
+                        <img src="imagens/1.png" alt="outra imagem do menu" class="imagem">
+                    </div>`;
+                break;
+
+            case 'notas':
+                texto = `
+                    <div class="notas-content">
+                        <h2 class="titulo">Notas dos Devs</h2>
+                        <p class="texto">Comentários e observações dos desenvolvedores sobre o processo de criação.</p>
+                    </div>`;
+                break;
+
+            case 'finam':
+                 texto = `
+                     <div class="pix-content">
+            <h2 class="titulo">Apoie a Equipe!</h2>
+            <p class="texto">Você pode contribuir com a equipe independente via PIX. Qualquer valor é bem-vindo e nos ajuda a continuar desenvolvendo!</p>
+
+            <div class="pix-detalhes">
+                <p><strong>Mensagem:</strong> Apoie nosso projeto! isso nos ajuda a continuar a fazer atualizações e trazer novidades e até a fazer mais jogos!</p>
+                <p><strong>Mensagem:</strong> espere para poder ajudar...</p>
+                </div>
+                <p class="agradecimento">Muito obrigado pelo seu apoio <3</p>
+            </div>
+        </div>`;
+    break;
+
+            default:
+                texto = `<p class="erro">Desculpe... Opção não encontrada.</p>`;
+                break;
+        }
+
+        conteudo.innerHTML = texto;
+    }
+</script>
+
+<!-- Corrigi a referência do arquivo JavaScript -->
+<!-- <script src="script.js"></script> --> 
+
+
+<!-- Footer adicionado abaixo do site -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-info">
+      <p>© 2025 Breaking4TH. Todos os direitos reservados.</p>
+      <p>Site oficial do jogo Breaking4TH — desenvolvido pela equipe independente.</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://discord.gg/zapjZYbNfF" target="_blank">
+        <img src="imagens/3073764.png" alt="Discord" class="footer-icon" />
+      </a>
+      <a href="https://www.youtube.com/@Breaking4TH-44" target="_blank">
+        <img src="imagens/youtube.png" alt="Youtube" class="footer-icon" />
+      </a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

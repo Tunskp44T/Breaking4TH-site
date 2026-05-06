@@ -1,0 +1,269 @@
+/* ===== Estilo Geral ===== */
+body {
+  color: #f8f8f8;
+  background: linear-gradient(180deg, #4f004f, #000a2d);
+  margin: 0;
+  font-family: "Oswald", sans-serif;
+  margin-bottom: 100px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h3, header, p {
+  cursor: default;
+  letter-spacing: 1.2px;
+  text-shadow: 0 0 8px rgba(255,255,255,0.2);
+}
+
+/* ===== Cabeçalho ===== */
+header {
+border-bottom: 4px solid #ff004c;
+padding: 20px 25px;
+font-size: 36px;
+color: #ff4fa3;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px; /* espaço entre o texto e a imagem */
+background: linear-gradient(90deg, #150015, #2b0030);
+text-shadow: 0 0 10px #ff4fa3, 0 0 20px #ff1e8e;
+box-shadow: 0 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+
+/* ===== Seção de Boas-vindas ===== */
+.principio {
+  background: rgba(20, 0, 30, 0.85);
+  padding: 90px 0;
+  display: flex;
+  justify-content: center;
+  background-image: url('imagens/1.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  box-shadow: inset 0 0 50px rgba(0,0,0,0.9);
+}
+
+/* ===== Texto de Chamada ===== */
+.chamada-texto h1 {
+  font-size: 64px;
+  color: #ff3f5f;
+  text-shadow: 0 0 15px #ff3f5f, 0 0 25px #ff1f3f;
+}
+
+.chamada-texto p {
+  font-size: 21px;
+  color: #ffefff;
+}
+
+/* ===== Navegação ===== */
+.opçoes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px;
+  border-bottom: solid 4px #00ffae;
+  background: linear-gradient(180deg, #121212, #1d1d1d);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.opçoes h1 {
+  padding: 12px 28px;
+  cursor: pointer;
+  font-size: 27px;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  color: #f5f5f5;
+}
+
+.opçoes h1:hover {
+  color: #00ffae;
+  background: rgba(255,255,255,0.05);
+  transform: translateY(-2px);
+}
+
+.opçoes h1.active {
+  color: #ffdd00;
+  text-shadow: 0 0 8px #ffdd00;
+}
+
+/* ===== Botões ===== */
+.btn {
+  background: linear-gradient(45deg, #ff0059, #d600ff);
+  border: none;
+  color: white;
+  padding: 14px 34px;
+  cursor: pointer;
+  font-size: 20px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 12px 0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 14px rgba(255, 0, 140, 0.6);
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #ff4b9e, #e233ff);
+  box-shadow: 0 0 22px rgba(255, 0, 140, 0.9);
+  transform: scale(1.05);
+}
+
+/* ===== Conteúdo ===== */
+.inicio-content, .creditos-content, .download-content, .sobre-content, .processo-content, .notas-content {
+  padding: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.38);
+  border-radius: 12px;
+  margin: 25px auto;
+  max-width: 1000px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.6);
+}
+
+.titulo {
+  font-size: 36px;
+  color: #00ffae;
+  text-shadow: 0 0 10px #00ffae;
+}
+
+.texto {
+  font-size: 19px;
+  color: #ffffff;
+}
+
+.imagem {
+  width: 100%;
+  max-width: 620px;
+  border-radius: 10px;
+  box-shadow: 0 0 14px rgba(0,0,0,0.6);
+}
+
+/* ===== Chat ===== */
+.chat-container {
+  width: 420px;
+  height: 520px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  border: 2px solid #555;
+  padding: 22px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+.user-message {
+  background-color: #ff4fa3;
+  text-align: right;
+  margin-left: auto;
+  border-radius: 14px 14px 0 14px;
+}
+
+.bot-message {
+  background-color: #3fafff;
+  text-align: left;
+  margin-right: auto;
+  border-radius: 14px 14px 14px 0;
+}
+
+input[type="text"] {
+  background-color: #333;
+  border: 1px solid #666;
+  color: #fff;
+}
+
+button {
+  background: linear-gradient(45deg, #ff4fa3, #3fafff);
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #ff7fbd, #5fc3ff);
+}
+
+
+.pix-content {
+  background: #1e1e2f;
+  color: #f5f5f5;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.pix-content .titulo {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #00e676;
+}
+
+.pix-content .texto {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #cccccc;
+}
+
+.pix-detalhes p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.pix-qr {
+  margin: 20px 0;
+}
+
+.pix-qr img {
+  width: 200px;
+  height: 200px;
+  border: 4px solid #00e676;
+  border-radius: 12px;
+}
+
+.agradecimento {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color:white
+}
+
+  .footer {
+    width: 100%;
+    background-color: #0e1117;
+    color: white;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: "Oswald", sans-serif;
+  }
+
+  .footer-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .footer-info p {
+    margin: 5px 0;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 15px;
+  }
+
+  .footer-icon {
+    width: 30px;
+    height: 30px;
+    /*filter: invert(1);*/
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .footer-icon:hover {
+    opacity: 0.6;
+  }
